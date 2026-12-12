@@ -1,0 +1,9 @@
+.login-message {
+    display: none;
+    margin: 10px 0;
+    padding: 8px 10px;
+    border-radius: 3px;
+    color: #a94442;
+    background: #f2dede;
+    font-size: 13px;
+}
