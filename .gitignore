@@ -32,5 +32,5 @@ user_guide_src/cilexer/pycilexer.egg-info/*
 /tests/results/
 
 # My additions
-application/config/database.php
-*.zip
+# application/config/database.php
+# *.zip

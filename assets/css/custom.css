@@ -6,4 +6,8 @@
     color: #a94442;
     background: #f2dede;
     font-size: 13px;
+    clear: both;
+    text-align: center;
+    position: relative;
+    top: 10px;
 }

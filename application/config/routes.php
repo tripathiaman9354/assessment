@@ -56,3 +56,7 @@ $route['Dashboard.php'] = 'dashboard';
 $route['Logout.php'] = 'auth/logout';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
+$route['MyAccount/MyProfile.php'] = 'myaccount/myprofile';
+$route['Assessment/qone.php'] = 'assessment/qone';
+$route['Assessment/qtwo.php'] = 'assessment/qtwo';
+$route['Assessment/qthree.php'] = 'assessment/qthree';
